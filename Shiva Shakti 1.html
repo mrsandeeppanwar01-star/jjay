@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080909" />
+  <title>Shiva Shakti | Booking & WhatsApp Support</title>
+  <style>
+    :root { color-scheme: dark; --lime:#c9ff00; --gold:#ffb51b; --cyan:#20d8ed; }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; min-height:100vh; color:#f7f7f7; font-family:Arial, Helvetica, sans-serif;
+      background: radial-gradient(ellipse at 50% 23%, rgba(188,255,0,.13), transparent 30%),
+                  radial-gradient(ellipse at 10% 90%, rgba(0,205,190,.08), transparent 34%), #070808;
+      display:flex; justify-content:center;
+    }
+    main { width:min(100%, 760px); min-height:100vh; padding:54px 24px 38px; text-align:center; display:flex; flex-direction:column; align-items:center; }
+    .logo {
+      width:218px; height:218px; border:4px solid var(--lime); border-radius:50%;
+      display:grid; place-items:center; margin:34px auto 52px;
+      background:radial-gradient(circle, #171a12 0%, #090a09 70%);
+      box-shadow:0 0 18px rgba(201,255,0,.8), 0 0 62px rgba(201,255,0,.23), inset 0 0 24px rgba(255,181,27,.08);
+    }
+    .logo span { font-size:clamp(25px, 6vw, 39px); font-weight:900; letter-spacing:-1.5px; white-space:nowrap;
+      color:#ffd23e; text-shadow:2px 3px 0 #d94c12, 0 0 13px rgba(255,190,25,.55); }
+    h1 { margin:0; font-size:clamp(36px, 8vw, 54px); font-weight:900; letter-spacing:-1.5px;
+      background:linear-gradient(100deg,#c9ff00,#ffbd28 65%,#ff8b18); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .eyebrow { margin:18px 0 28px; letter-spacing:5px; font-size:clamp(13px, 3vw, 19px); color:#c8c8c8; }
+    .intro { max-width:630px; margin:0 0 52px; color:#aaa; font-size:clamp(17px, 3.5vw, 23px); line-height:1.7; }
+    .cta {
+      width:100%; min-height:116px; padding:22px 18px; border-radius:30px; display:flex; align-items:center; justify-content:center; gap:18px;
+      text-decoration:none; color:#080900; font-size:clamp(19px, 4vw, 27px); font-weight:900; letter-spacing:.5px;
+      background:linear-gradient(100deg,#caff00 0%,#ffe022 48%,#ffad20 100%);
+      box-shadow:0 10px 38px rgba(201,255,0,.18); transition:transform .18s ease, filter .18s ease;
+    }
+    .cta:hover { transform:translateY(-3px); filter:brightness(1.06); }
+    .wa { width:46px; height:46px; border-radius:50%; display:grid; place-items:center; background:#080a08; color:var(--lime); flex:none; }
+    .wa svg { width:27px; height:27px; }
+    .hint { margin:22px 0 54px; color:#999; font-size:17px; }
+    .features { width:100%; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .feature { min-height:205px; padding:28px 12px 22px; border:1px solid rgba(255,190,40,.25); border-radius:30px;
+      background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)); box-shadow:inset 0 1px 0 rgba(255,255,255,.05); }
+    .feature svg { width:43px; height:43px; margin-bottom:18px; }
+    .feature strong { display:block; font-size:clamp(18px,3.5vw,26px); margin-bottom:10px; }
+    .feature small { color:#aaa; font-size:14px; letter-spacing:2px; }
+    .trust { margin:54px 0 22px; color:#aaa; font-size:17px; line-height:2; }
+    .trust b { color:var(--lime); margin:0 9px; }
+    footer { color:#777; font-size:14px; line-height:1.7; max-width:620px; }
+    @media (max-width:560px) {
+      main { padding:34px 18px 30px; }
+      .logo { width:190px; height:190px; margin:28px auto 48px; }
+      .features { gap:10px; }
+      .feature { min-height:174px; padding:23px 6px 16px; border-radius:24px; }
+      .feature svg { width:36px; height:36px; }
+      .feature small { font-size:11px; letter-spacing:1px; }
+      .cta { min-height:100px; border-radius:26px; }
+      .hint { margin-bottom:42px; }
+    }
+    @media (max-width:360px) { .features { grid-template-columns:1fr; } .feature { min-height:140px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logo" aria-label="Shiva Shakti logo"><span>SHIVA SHAKTI</span></div>
+    <h1>SHIVA SHAKTI</h1>
+    <div class="eyebrow">BOOKING &amp; SUPPORT</div>
+    <p class="intro">Shiva Shakti booking ke liye WhatsApp par humse seedha sampark karein.</p>
+
+    <a class="cta" href="https://wa.me/573172871484?text=Namaste%2C%20mujhe%20Shiva%20Shakti%20booking%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp now">
+      <span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.8A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8.7 8.2c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.7 1.4-.5.4-1.1.6-1.8.4-1-.2-2.2-.8-3.5-2-1.1-1-1.9-2.3-2.1-3.2-.2-.8.1-1.5.4-2Z"/></svg></span>
+      <span>WHATSAPP NOW</span>
+    </a>
+    <p class="hint">Tap the button to open WhatsApp chat in a new tab.</p>
+
+    <section class="features" aria-label="Service highlights">
+      <div class="feature">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#ffd52e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="19"/><path d="M24 12v13l9 5"/></svg>
+        <strong>QUICK</strong><small>RESPONSE</small>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#20d8ed" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="15" r="7"/><path d="M5 39v-4c0-6 5-10 12-10h3M31 11a7 7 0 0 1 0 14M29 27c8 0 14 4 14 10v2"/></svg>
+        <strong>DIRECT</strong><small>CONTACT</small>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#c9ff00" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="19"/><path d="M18.5 18a5.7 5.7 0 1 1 9.6 4.1c-2.5 2.2-4.1 3.2-4.1 6M24 35h.1"/></svg>
+        <strong>HELP</strong><small>ASSISTANCE</small>
+      </div>
+    </section>
+
+    <div class="trust"><b>✓</b> Simple WhatsApp Booking <span> · </span><b>⚡</b> Direct Access</div>
+    <footer>For booking enquiries and assistance, please contact us through the WhatsApp button above.</footer>
+  </main>
+</body>
+</html>
